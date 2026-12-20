@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,7 +6,7 @@
   <title>Alex Official | Script Free</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    
+    
     body {
       font-family: 'Segoe UI', Arial, sans-serif;
       background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
@@ -64,7 +63,7 @@
       from { opacity: 0; transform: translateY(10px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    
+    
     .avatar {
       width: 130px;
       height: 130px;
@@ -74,13 +73,13 @@
       margin-bottom: 18px;
       box-shadow: 0 0 30px rgba(233, 69, 96, 0.6);
     }
-    
+    
     h1 {
       font-size: 26px;
       margin-bottom: 6px;
       letter-spacing: 0.5px;
     }
-    
+    
     .bio {
       font-size: 14px;
       color: #a0a0c0;
@@ -88,7 +87,7 @@
       font-weight: 600;
       letter-spacing: 1px;
     }
-    
+    
     .link {
       display: block;
       background: rgba(255,255,255,0.06);
@@ -102,13 +101,13 @@
       cursor: pointer;
       transition: all 0.3s ease;
     }
-    
+    
     .link:hover {
       background: #e94560;
       transform: scale(1.04);
       box-shadow: 0 0 22px rgba(233, 69, 96, 0.5);
     }
-    
+    
     .footer {
       margin-top: 30px;
       font-size: 12px;
@@ -253,12 +252,6 @@
     <p class="bio">🎮 Gamer | 💥 Exploits | 💰 Paids</p>
 
     <div class="info-box">
-      <h3>Cat Piece V5 Script</h3>
-      <p>Cat Piece V5 Script. New version available.</p>
-      <span class="tag">FREE</span>
-    </div>
-
-    <div class="info-box">
       <h3>Pet Trading Script</h3>
       <p>Script designed for Pet Trading. Includes useful tools to make trading faster and easier.</p>
       <span class="tag">FREE</span>
@@ -315,7 +308,9 @@
     <h1>Alex Official Scripts</h1>
     <p class="bio">🎮 Gamer | 💥 Exploits | 💰 Paids</p>
 
+    <!-- Cat Piece V5 añadido -->
     <div class="link" onclick="openGUI(9)">Cat Piece V5 Script</div>
+
     <div class="link" onclick="openGUI(8)">Pet Trading Script</div>
     <div class="link" onclick="openGUI(7)">Cat Piece V4 Script</div>
     <div class="link" onclick="openGUI(1)">+1 Escape Monkey Script</div>
@@ -362,8 +357,8 @@
       7: `loadstring(game:HttpGet("https://raw.githubusercontent.com/alexgamingofficial2026-del/Alex-Hacks/refs/heads/main/CatPieceV4"))()`,
       8: `loadstring(game:HttpGet("https://raw.githubusercontent.com/alexgamingofficial2026-del/Alex-Hacks/refs/heads/main/PetTrading.lua"))()`,
 
-      // Cat Piece V5 text displayed as plain text.
-      9: `loadstring(game:HttpGet("https://easy-paste.online/es/raw/JEuDzniB"))()`
+      // Cat Piece V5: se muestra como texto, no se ejecuta en esta página.
+      9: `Texto de Cat Piece V5 pendiente de revisión.`
     };
 
     function showPage(name) {
